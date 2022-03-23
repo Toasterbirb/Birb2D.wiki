@@ -41,3 +41,8 @@ make -j$(nproc) run_quick_tests
 ```sh
 make -j$(nproc) run_tests
 ```
+
+### Generate doxygen docs
+```sh
+doxygen doxygen_config
+```
