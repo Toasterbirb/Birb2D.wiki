@@ -18,6 +18,7 @@ This script will download all of the SDL2 dependencies and compile them from sou
 
 ## Compiling
 ### Shared library
+This should be compiled as the normal user before running `sudo make install` even if you are going to install the static library, since `make install_static` will link the static library for you. Compiling the object files etc. before running the install command as root avoids permission issues. This doesn't apply though if you are going to set a custom DESTDIR to a directory where your normal user has permissions to write to
 ```sh
 make -j$(nproc) engine_lib
 ```
