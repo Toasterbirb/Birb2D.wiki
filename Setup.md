@@ -34,7 +34,7 @@ make uninstall
 ### Install static library and headers
 This will get rid of the shared library to make linking easier. Make sure to install the shared library back if you need that. Doing so will automatically remove the static library.
 ```sh
-make install install_static
+make install_static
 ```
 
 ### Compile tests
