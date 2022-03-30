@@ -1,16 +1,20 @@
 ## Requirements for compiling Birb2D
 ### SDL2 libraries
-- SDL2
-- SDL2_image
-- SDL2_ttf
-- SDL2_mixer
-- SDL2_gfx
+- [SDL2](https://www.libsdl.org/download-2.0.php)
+- [SDL2_image](https://www.libsdl.org/projects/SDL_image/)
+- [SDL2_ttf](https://github.com/libsdl-org/SDL_ttf)
+- [SDL2_mixer](https://www.libsdl.org/projects/SDL_mixer/)
+- [SDL2_gfx](https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/)
 
 ### Compiler and the build system
 - GCC (g++)
 - Make
-- rsync (optional)
 - doxygen (optional)
+
+### Installing dependencies on a system with too old libraries
+https://github.com/Toasterbirb/SDL2-installer
+
+This script will download all of the SDL2 dependencies and compile them from source. The script handles dependency checking etc. so it will let you know if something is missing. If you have to resort to scripts like this though, I'm pretty sure you already know how to compile SDL2 from source yourself or install the development binaries etc. from the website.
 
 ## Compiling
 ### Shared library
