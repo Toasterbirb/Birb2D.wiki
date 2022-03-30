@@ -11,7 +11,7 @@
 - Make
 - doxygen (optional)
 
-### Installing dependencies on a system with too old libraries
+### Installing dependencies without a package manager
 https://github.com/Toasterbirb/SDL2-installer
 
 This script will download all of the SDL2 dependencies and compile them from source. The script handles dependency checking etc. so it will let you know if something is missing. If you have to resort to scripts like this though, I'm pretty sure you already know how to compile SDL2 from source yourself or install the development binaries etc. from the website.
