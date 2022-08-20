@@ -18,7 +18,7 @@ cd build
 cmake ..
 make -j$(nproc)
 ```
-The CMakeLists.txt has some extra options at the top. They can also be listed by running the command `cmake -LA`. Build options related to Birb2D should be at the bottom of the output.
+The CMakeLists.txt has some extra options at the top. They can also be listed by running the command `cmake -L` in the project root
 
 ## Running the tests
 If the tests were compiled, you can run all of the tests by running `build/tests/test`. To skip all timing, audio and graphis related things run the tests with this command `test -tce="*rendering*,*audio*,*timer*"`.
