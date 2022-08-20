@@ -23,6 +23,12 @@ The CMakeLists.txt has some extra options at the top. They can also be listed by
 ## Running the tests
 If the tests were compiled, you can run all of the tests by running `build/tests/test`. To skip all timing, audio and graphis related things run the tests with this command `test -tce="*rendering*,*audio*,*timer*"`.
 
+# Using Birb2D
+There's a project wizard located at `build/utils/birb-project` that makes creating new projects quite simple. It also uses a symlink for adding the Birb2D source code to the new project to skip cloning it again. The project wizard creates a simple hello world program that opens a black screen.
+
+To compile this project, the process is pretty much the same as for Birb2D. Create a build directory and run `cmake .. ; make -j$(nproc)`.
+
+
 ---
 # Legacy instructions
 These are only for historical purposes and aren't used in the new versions that use CMake
