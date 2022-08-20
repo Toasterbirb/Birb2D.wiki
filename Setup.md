@@ -1,3 +1,32 @@
+# Compiling Birb2D
+
+## Dependencies
+This list might evolve and might not be up-to-date. The package names are from ubuntu, but should be quite similar for other distributions
+- libfluidsynth-dev
+- libxmp-dev
+- libflac-dev
+- libopusfile-dev
+- libsdl2-dev
+- g++
+- cmake
+- doxygen (optional)
+
+## Compiling
+```sh
+mkdir build
+cd build
+cmake ..
+make -j$(nproc)
+```
+The CMakeLists.txt has some extra options at the top. They can also be listed by running the command `cmake -LA`. Build options related to Birb2D should be at the bottom of the output.
+
+## Running the tests
+If the tests were compiled, you can run all of the tests by running `build/tests/test`. To skip all timing, audio and graphis related things run the tests with this command `test -tce="*rendering*,*audio*,*timer*"`.
+
+---
+# Legacy instructions
+These are only for historical purposes and aren't used in the new versions that use CMake
+
 ## Requirements for compiling Birb2D
 ### SDL2 libraries
 - [SDL2](https://www.libsdl.org/download-2.0.php)
