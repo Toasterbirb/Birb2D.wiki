@@ -2,14 +2,10 @@
 
 ## Dependencies
 This list might evolve and might not be up-to-date. The package names are from ubuntu, but should be quite similar for other distributions
-- libfluidsynth-dev
-- libxmp-dev
-- libflac-dev
-- libopusfile-dev
-- libsdl2-dev
 - g++
 - cmake
 - doxygen (optional)
+- zlib (optional, needed for asset bundling)
 
 ## Compiling
 ```sh
